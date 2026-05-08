@@ -1,0 +1,8 @@
+﻿  main.c
+D:\Lenguajes4\CProyecto1\Player.h(52,11): warning C4101: 'temp': unreferenced local variable
+  (compiling source file 'main.c')
+  
+D:\Lenguajes4\CProyecto1\main.c(11,8): warning C4013: 'time' undefined; assuming extern returning int
+  CProyecto1.vcxproj -> D:\Lenguajes4\CProyecto1\x64\Debug\CProyecto1.exe
+  "pwsh.exe" no se reconoce como un comando interno o externo,
+  programa o archivo por lotes ejecutable.
